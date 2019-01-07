@@ -12,3 +12,5 @@ Após a geração do arquivo da coleção de serviços com o *emsbuscatalog-2-po
 
 [produção.postman_environment.json](https://raw.githubusercontent.com/wiki/mateusmanuel/emsbuscatalog-2-postman/envs/produção.postman_environment.json)
 
+[[https://raw.githubusercontent.com/wiki/mateusmanuel/emsbuscatalog-2-postman/images/envs.gif|alt=Adicionar Ambiente]]
+
